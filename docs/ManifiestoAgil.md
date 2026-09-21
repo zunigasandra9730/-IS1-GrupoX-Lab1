@@ -32,3 +32,5 @@ Las metodologías tradicionales abogaban por realizar los mínimos cambios posib
 La mentalidad ágil da un giro radical a este método rígido, argumentando que el cambio puede beneficiar el proceso de desarrollo de software. Al aceptar el cambio, se abren nuevas posibilidades y formas de mejorar. Los equipos ágiles trabajan en ciclos cortos e iterativos, lo que les permite reaccionar rápidamente e implementar cambios de forma continua. Esto, en última instancia, se traduce en mejores productos.
 
 Estos cuatro valores constituyen la base del desarrollo de software ágil, destacando las áreas prioritarias clave en las que los equipos deben centrar sus esfuerzos. Los valores fundamentales están respaldados por los 12 principios del Manifiesto Ágil.
+
+Agregando enlace de la tarjeta en Trello: 
